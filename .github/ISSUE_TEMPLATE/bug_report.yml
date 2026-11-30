@@ -1,0 +1,65 @@
+name: Report a problem
+description: Something in Luscus does not work as it should.
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to tell us. Please write nothing personal here: this issue
+        is public.
+  - type: input
+    id: version
+    attributes:
+      label: Version of Luscus
+      description: Shown at the bottom of the navigation, under About.
+      placeholder: "0.2.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Version of Windows
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: false
+  - type: textarea
+    id: devices
+    attributes:
+      label: Devices involved
+      description: The devices concerned, as Luscus names them — model and how they are plugged in.
+      placeholder: "VPC Control Panel #2, VPC WarBRD base with an Alpha Prime grip"
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you saw, and the message Luscus showed if any.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to make it happen again
+      description: The steps, one per line, from the opening of Luscus.
+      placeholder: |
+        1. Open the Devices tab
+        2. ...
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: false
+  - type: textarea
+    id: files
+    attributes:
+      label: Files, screenshots
+      description: |
+        A screenshot often says more than a long text. Your configuration files are in
+        %LOCALAPPDATA%\Luscus; join one only if it is needed — it holds the names you gave.
+    validations:
+      required: false
