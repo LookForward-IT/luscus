@@ -1,0 +1,39 @@
+name: Suggest an improvement
+description: An idea that would make Luscus more useful to you.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sharing it. Please write nothing personal here: this issue is public.
+  - type: textarea
+    id: need
+    attributes:
+      label: What you would like to do
+      description: |
+        The situation and what you want to achieve — in the cockpit, in a game, on your
+        devices — rather than the solution you imagine.
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How you do it today
+      description: With Luscus, another tool, or not at all.
+    validations:
+      required: false
+  - type: textarea
+    id: idea
+    attributes:
+      label: How you see it in Luscus
+      description: If you have an idea of how it could look or work.
+    validations:
+      required: false
+  - type: textarea
+    id: devices
+    attributes:
+      label: Devices and games involved
+      placeholder: "VPC Control Panel #2, DCS World"
+    validations:
+      required: false
