@@ -1,43 +1,47 @@
 # 🌟 Luscus
 
-**Luscus** is a utility developed for the community of owners of **Virpil** branded equipment. Our goal is simply to help users get the absolute most out of their hardware by providing simple lighting customization.
+**Luscus** brings the LEDs of your **Virpil** flight-sim hardware to life. They follow what you do: a LED can show where a selector stands, how far the throttle is pushed, whether your grip's trigger is at its first or second stage — even when that control is on another device. One profile per aircraft, and your whole setup lights up to match.
 
-We aim to make the complex world of peripheral lighting feel intuitive and seamless.
+<!-- Image to come: a screenshot of the Layout tab, dropped in GitHub's editor when the README is posted. -->
 
-## ✨ Key Features
+## ✨ What Luscus does
 
-*   **One-Click Profile Switching:** Customize all connected peripherals simultaneously. Switch between full, coordinated setups with a single click.
-*   **Multi-Profile Support:** Create and save numerous lighting profiles for different uses (e.g., Flight Sim, Space Sim, general use).
-*   **Comprehensive Control:** Design lighting layouts that can be independently managed for each connected piece of hardware.
-*   **Currently Supported Hardware:**
-    *   `MongoosT-50CM3`
-    *   `Control Panel #1`
+- **Set up step by step.** For the models it knows, Luscus proposes all the controls of a device at once and shows a drawing of where each one is; then it asks you to operate them one by one, and recognises each.
+- **One panel, several uses.** A selector or a switch can change the whole set of colours: a layer takes over while it holds a position.
+- **See it as you build it.** While you edit a layout, your real LEDs show the result.
+- **Built to last.** Your devices keep their names and settings, plugged in or not; a new USB port or a firmware update only asks you to recognise their controls again.
 
-## 🚀 Version 0.1.0 (The Demonstrator)
+## 🎛️ Supported hardware
 
-This initial version serves as a proof-of-concept and a stable base for community use. While it is functional "out of the box," its structure is designed to be solid and extensible for future improvements.
+- **LEDs:** the Virpil `Alpha Prime` grip, `MongoosT-50CM3` throttle and `Control Panel #1`.
+- **Controls read:** those of most game controllers Windows sees as a joystick — another Virpil device, pedals, a stick of another brand.
+- **Daisy chains:** Luscus tries to support a secondary device plugged into the `AUX` port of a primary one; it has been tried on a few setups only. If yours does not light as expected, please tell us in an [issue](https://github.com/LookForward-IT/luscus/issues/new/choose): your report helps make it work.
 
-### 🎛️ How to Use Luscus
+Your Virpil device is not in the list? Tell us (see below): with your help, it can be.
 
-This application is designed for ease of use:
+## 🚀 Download and run
 
-1.  **Launch:** Simply double-click the executable (`.exe`). There are no external dependencies required!
-2.  **System Tab (The Hardware):**
-    *   This tab lists all available hardware detected on your system.
-    *   Select the correct model for Virpil ones.
-    *   *Advanced Tip:* Series connection is supported (secondary peripherals plugged into an `AUX` port) !
-    *   **Naming Devices:** Please remember to name your devices. This custom name allows you to override the default USB name, which is crucial safety measure during potential firmware updates.
-3.  **Layout Tab (The Design):**
-    *   This is where the customization happens. A layout is strictly associated with one specific model.
-    *   The strength of Luscus is that you can create multiple layouts for a single model—allowing you to store specific lighting states for different contexts.
-4.  **Profile Tab (The Experience):**
-    *   Create as many profiles as you need (e.g., "FA/18," "A10-C," "300i," "Python").
-    *   In each profile, you associate the desired *Layout* to each specific piece of hardware.
-    *   When you select and apply a profile, the single-click magic happens: all associated peripherals switch to their defined, coordinated state.
+1. Download `luscus.exe` from the [latest release](https://github.com/LookForward-IT/luscus/releases/latest). It needs a 64-bit Windows 10 or later, and has been tried on Windows 11; there is nothing to install.
+2. Scan it with your antivirus, then run it. As the file is not signed, Windows may show "Windows protected your PC": choose "More info", then "Run anyway". If your antivirus raises an alert, tell us in an [issue](https://github.com/LookForward-IT/luscus/issues/new/choose).
+3. Follow the [Getting started](https://github.com/LookForward-IT/luscus/wiki/Getting-started) guide: from your first device to your first profile.
 
-## 🤝 Community & Contribution
+## 🚧 Not yet
 
-This project thrives on feedback and community involvement! We are actively seeking feedback and enthusiasm to improve Luscus.
+Luscus is young, and says plainly what it does not do yet:
 
-*   **Hardware Not Supported?** If you own Virpil equipment not listed here, we would love for you to test it! If you are motivated and interested in helping us extend the compatibility list, please let us know. Your participation is the best contribution we can ask for.
-*   **Bugs/Improvements:** Did you find a bug, or do you have an idea for a feature? Please open an Issue—all suggestions are highly appreciated!
+- It does not bind your controls to the game: you keep doing that in the game, and Luscus lights your hardware to go with it.
+- It does not know what happens in the game: a LED follows your controls, not the state of the aircraft.
+- It drives the LEDs of the three models above only.
+
+## 🔒 Privacy
+
+At each launch Luscus asks GitHub for its News page and for the latest release. It sends nothing about you; GitHub sees, as any server does, the address of your computer. Your configuration stays on your computer.
+
+## 📜 Terms of use
+
+Luscus is distributed as a binary under its terms of use, which you accept at the first launch and can read again in its About tab.
+
+## 🤝 Feedback and news
+
+- **A problem, an idea?** Use "Report a problem" or "Suggest an improvement" in the About tab, or open an [issue](https://github.com/LookForward-IT/luscus/issues/new/choose).
+- **News:** new versions, tutorials and what is coming are announced on the [News](https://github.com/LookForward-IT/luscus/wiki/News) page, which Luscus shows in its About tab.
