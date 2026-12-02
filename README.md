@@ -2,7 +2,7 @@
 
 **Luscus** brings the LEDs of your **Virpil** flight-sim hardware to life. They follow what you do: a LED can show where a selector stands, how far the throttle is pushed, whether your grip's trigger is at its first or second stage — even when that control is on another device. One profile per aircraft, and your whole setup lights up to match.
 
-<img width="1537" height="896" alt="image" src="https://github.com/user-attachments/assets/9ba33023-75ce-43cf-9082-50af82fb4a89" />
+<img width="1537" height="896" alt="The Layout tab of Luscus" src="https://github.com/user-attachments/assets/9ba33023-75ce-43cf-9082-50af82fb4a89" />
 
 ## ✨ What Luscus does
 
