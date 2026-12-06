@@ -14,7 +14,7 @@
 ## 🎛️ Supported hardware
 
 - **LEDs:** the Virpil `Alpha Prime` grip, `MongoosT-50CM3` throttle and `Control Panel #1`; in beta, the `Control Panel #2` and `Control Panel #3` — not yet tried on the device: if you have one, tell us how it goes in an [issue](https://github.com/LookForward-IT/luscus/issues/new/choose).
-- **Firmware:** Luscus is aligned with Virpil's firmware `VPC-JOY-20261027`, which we strongly recommend — the current VPC Software Suite requires it anyway. The [firmware guide](https://github.com/LookForward-IT/luscus/wiki/Firmware) shows how to set it up.
+- **Firmware:** Luscus is aligned with Virpil's firmware `VPC-JOY-20261027`, which we strongly recommend — the current VPC Software Suite requires it anyway. The [firmware guide](https://github.com/LookForward-IT/luscus/wiki/Virpil-Firmware) shows how to set it up.
 - **Controls read:** those of most game controllers Windows sees as a joystick — another Virpil device, pedals, a stick of another brand.
 - **Daisy chains:** a secondary device plugged into the `AUX` port of a primary one works — a `Control Panel #1` behind a `MongoosT-50CM3` or behind a `WarBRD-D` base. Another chain? Tell us in an [issue](https://github.com/LookForward-IT/luscus/issues/new/choose) how it goes.
 
