@@ -13,9 +13,10 @@
 
 ## 🎛️ Supported hardware
 
-- **LEDs:** the Virpil `Alpha Prime` grip, `MongoosT-50CM3` throttle and `Control Panel #1`.
+- **LEDs:** the Virpil `Alpha Prime` grip, `MongoosT-50CM3` throttle and `Control Panel #1`; in beta, the `Control Panel #2` and `Control Panel #3` — not yet tried on the device: if you have one, tell us how it goes in an [issue](https://github.com/LookForward-IT/luscus/issues/new/choose).
+- **Firmware:** Luscus is aligned with Virpil's firmware `VPC-JOY-20261027`, which we strongly recommend — the current VPC Software Suite requires it anyway. The [firmware guide](https://github.com/LookForward-IT/luscus/wiki/Firmware) shows how to set it up.
 - **Controls read:** those of most game controllers Windows sees as a joystick — another Virpil device, pedals, a stick of another brand.
-- **Daisy chains:** Luscus tries to support a secondary device plugged into the `AUX` port of a primary one; it has been tried on a few setups only. If yours does not light as expected, please tell us in an [issue](https://github.com/LookForward-IT/luscus/issues/new/choose): your report helps make it work.
+- **Daisy chains:** a secondary device plugged into the `AUX` port of a primary one works — a `Control Panel #1` behind a `MongoosT-50CM3` or behind a `WarBRD-D` base. Another chain? Tell us in an [issue](https://github.com/LookForward-IT/luscus/issues/new/choose) how it goes.
 
 Your Virpil device is not in the list? Tell us (see below): with your help, it can be.
 
@@ -31,7 +32,7 @@ Luscus is young, and says plainly what it does not do yet:
 
 - It does not bind your controls to the game: you keep doing that in the game, and Luscus lights your hardware to go with it.
 - It does not know what happens in the game: a LED follows your controls, not the state of the aircraft.
-- It drives the LEDs of the three models above only.
+- It drives the LEDs of the models above only..
 
 ## 🔒 Privacy
 
